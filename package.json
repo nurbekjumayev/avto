@@ -1,0 +1,12 @@
+{
+  "name": "avto-fleet-management",
+  "version": "1.0.0",
+  "description": "Enterprise-grade Fleet and Transport Management System",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ."
+  },
+  "keywords": [],
+  "author": "nurbekjumayev",
+  "license": "ISC"
+}
